@@ -63,10 +63,10 @@ at that peak.
 
 ![Strategies](reports/strategies.png)
 
-## What an independent review changed
+## What a review before publishing changed
 
-Before publishing, three reviewers checked the code, the data and every claim in this README, and a separate
-skeptic tried to refute each finding. Five problems survived and are fixed in the published version:
+Before publishing, three AI review agents checked the code, the data and every claim in this README, and a
+separate skeptic agent tried to refute each finding. Five problems survived and are fixed in the published version:
 
 - **Half of the scored "sentences" were table rows, legal text or boilerplate** repeated in every release. They
   score near zero and diluted every release's tone. Sentences now need closing punctuation outside the opening
